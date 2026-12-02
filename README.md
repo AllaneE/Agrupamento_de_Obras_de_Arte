@@ -128,8 +128,7 @@ A semente `42` é usada na amostragem, no UMAP (com `n_jobs=1`), no t-SNE, no K-
 .
 ├── README.md                                           # este arquivo
 ├── Agrupamento_de_Obras_de_Arte_via_Embedding.ipynb    # notebook (relatório técnico executável)
-└── slides/
-    └── apresentacao.pdf                                # slides da apresentação
+└── ProjetoFinal_AprendizadoDeMaquinaNS_compressed.pdf                              # slides da apresentação
 ```
  
  
